@@ -1,6 +1,6 @@
 {
   "name": "gemini-next-chat",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "private": true,
   "author": "Amery2010 <amery@xiangfa.org>",
   "license": "MIT",
@@ -13,7 +13,8 @@
     "tauri:dev": "tauri dev",
     "tauri:build": "tauri build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "preinstall": "node preinstall.js"
   },
   "dependencies": {
     "@google/generative-ai": "^0.21.0",
